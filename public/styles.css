@@ -1,0 +1,38 @@
+body {
+  display: flex;
+  height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+
+#sidebar {
+  width: 200px;
+  background: #f8f9fa;
+  padding: 20px;
+}
+
+#main {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.status-table {
+  display: none; /* hidden by default */
+}
+
+/* Super-obvious highlight for testing */
+.table-highlight td {
+  background-color: red !important;   /* force red on all cells */
+  color: white !important;            /* ensure text is readable */
+  /*font-size: 1.0em !important;*/
+  font-weight: bold !important;
+  /*border: 2px solid black !important;*/
+}
+
+@keyframes flash {
+  0% { background-color: #fff3cd; }
+  50% { background-color: #ffe8a1; }
+  100% { background-color: #fff3cd; }
+}
